@@ -1,1 +1,1 @@
-# mini-app-react-shoe-cart
+# Shoe Cart
